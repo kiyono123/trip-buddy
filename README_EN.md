@@ -6,6 +6,12 @@
 
 A zero-dependency, offline-first single-file travel companion. Hand-drawn style: itinerary, AA expense splitting, food discovery, and check-ins all packed into one HTML file. No sign-up, no internet required, no data uploaded.
 
+## Screenshots
+
+| Itinerary | Expenses |
+| :---: | :---: |
+| ![Itinerary](screenshot-plan.png) | ![Expenses](screenshot-expenses.png) |
+
 ## Features
 
 - **🗺️ Itinerary**: Plan attractions, transport, and restaurants day by day, automatically linked into a route, with credit for who suggested each idea; includes a route map and one-click copy to share the plan in a group chat.

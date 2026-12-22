@@ -1,5 +1,7 @@
 # 旅行搭子 · Trip Buddy
 
+[简体中文](README.md) | [English](README_EN.md)
+
 [在线体验](https://kiyono123.github.io/trip-buddy/)
 
 零依赖、纯离线的单文件旅行协作小应用。手绘风格，把行程、AA 记账、吃喝和打卡都装进一个 HTML 文件里，无需注册、无需联网、不上传任何数据。
